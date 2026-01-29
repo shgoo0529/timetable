@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>2026년 구성현의 1학기 시간표</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="container">
+		<section class="my-card">
+			<h2>홍길동</h2>
+			<p><strong>전공:</strong> 컴퓨터공학</p>
+			<p class="intro">“AI로 더 빨리 만들고 더 많이 실험합니다.”</p>
+			<p><strong>관심분야:</strong> 웹, 로봇, 데이터</p>
+			<button id="contactBtn">연락처 보기</button>
+			<div id="contactInfo" class="hidden">
+				<p>이메일: honggildong@email.com</p>
+				<p>GitHub: github.com/honggildong</p>
+			</div>
+		</section>
+		<section class="timetable-section">
+			<h2>2026년 구성현의 1학기 시간표</h2>
+			<form id="lectureForm">
+				<input type="text" id="lectureName" placeholder="강의명" required>
+				<input type="text" id="lectureRoom" placeholder="강의실" required>
+				<select id="lectureDay" required>
+					<option value="">요일</option>
+					<option value="월">월</option>
+					<option value="화">화</option>
+					<option value="수">수</option>
+					<option value="목">목</option>
+					<option value="금">금</option>
+				</select>
+				<select id="lectureStart" required>
+					<option value="">시작 시간</option>
+				</select>
+				<select id="lectureEnd" required>
+					<option value="">종료 시간</option>
+				</select>
+				<button type="submit">추가</button>
+			</form>
+			<div id="timetable"></div>
+		</section>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>
